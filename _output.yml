@@ -1,7 +1,8 @@
-
 bookdown::gitbook:
   includes:
-    in_header: header.html
+    in_header:
+      - header.html
+      - google_analytics.html
     after_body: footer.html
   css: style.css
   config:
