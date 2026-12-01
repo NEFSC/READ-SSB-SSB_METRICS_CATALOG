@@ -4,8 +4,10 @@ This file describes how you will update chapters.
 
 PRIOR to running the code scripts, you will need to clone the source repo of each chapter which is being pointed to.
 You have to do this rather than reading directly from the repo online because there are permission barriers.
-This is as easy as making a local repo of the source github repo, cloning and then doing a pull request.
+This is as easy as making a local repo of the source github repo, cloning and and pulling the repo to your desktop or local opperating pahty 
+
 Then you area ready to run the update code. 
+
 These repos should live in thier own folder eg: C:/Users/samantha.l.werner/Desktop/Github/READ-SSB-SSB_Metrics_Catalog_SOURCEDATA
 
 Once this is done, you will be able to "point" to the source data using the code. As long as the pathways are the same, you should be able to run the code after doing this first step. 
@@ -17,38 +19,36 @@ Good luck!
 ***Clone the following repos for the following chapters****
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Original sources if you lose your mapped connection 
-* Performance measures - 
+
+1. Performance measures - 
 https://github.com/NEFSC/READ-SSB-PM/blob/main/app/Views/home.twig
 https://github.com/NEFSC/READ-SSB-PM/blob/main/app/Views/definitions.twig
 
-Profit snapshots - https://github.com/NEFSC/READ-SSB-Vessel_Profit_Snapshots_2022/tree/main
 
-Cost data vis tool - Web Web https://github.com/NEFSC/READ-SSB-COST-DATA/tree/cost-data/app/Views/about.blade.php"
 
-Crew survey - 
+2. Cost data vis tool - Web Web https://github.com/NEFSC/READ-SSB-COST-DATA/tree/cost-data/app/Views/about.blade.php"
 
-RFA - https://github.com/NEFSC/READ-SSB-Lee-RFAdataset
 
-Trip cost model - to be built on Github instead of PDF format 
+3. Crew survey - copy and pasted from the site, not the repo yet 
 
-Quota change model - https://github.com/GArdini1/READ-SSB-Quota_Change_Model
 
-Port Indicators - 
+4. RFA - https://github.com/NEFSC/READ-SSB-Lee-RFAdataset
+#points to source_path <- "C:/READ-SSB-Lee-RFAdataset/READ-SSB-Lee-RFAdataset/documentation/output_documentation/output_data_description.md"
+
+5. Profit snapshots - https://github.com/NEFSC/READ-SSB-Vessel_Profit_Snapshots_2022/tree/main
+
+####Read Me's that match exactly and do not need additional code, could copy paste direclty if desired*#
+
+6. I/O model - https://github.com/GArdini1/READ-SSB-Input_Output_Modeling/blob/main/Chapter_Template%20(for%20SSB%20metrics%20catalog).R
+
+7. Trip cost model - The source is the metrics chapter 
+
+
+8. Quota change model - https://github.com/GArdini1/READ-SSB-Quota_Change_Model/blob/main/Chapter_Template%20(for%20SSB%20metrics%20catalog).R
+
+9. Port Indicators - https://github.com/NEFSC/READ_SSB_Port_Activity_Indicators/blob/main/README.md
+
+10. CEVRI -- https://github.com/TNoteva/READ-SSB-CEVRI-CORE (have not verified)
+
+11. RDT-- only lives on the site 
